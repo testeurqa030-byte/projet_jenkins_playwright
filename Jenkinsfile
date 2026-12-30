@@ -2,7 +2,7 @@ pipeline {
     agent {
         docker {
             image 'sbx/playwright:latest'
-            arg '-u root --entrypoint='
+            args '-u root --entrypoint='
         }
     }
 
